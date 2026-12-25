@@ -1,0 +1,4 @@
+streamlit
+pydantic
+pytest
+openai>=1.68.0
