@@ -1,6 +1,6 @@
 # BrightSteps AI
 
-## 2. Project Overview
+## Project Overview
 
 BrightSteps AI is an educational prototype that helps parents and caregivers
 explore personalized learning and play activity ideas for autistic children.
@@ -10,14 +10,14 @@ based on a small set of preferences selected in the app.
 BrightSteps AI is a demonstration project, not a medical, therapy, or
 clinical assessment application.
 
-## 3. Problem Statement
+## Problem Statement
 
 Parents and caregivers may want activity ideas that reflect a child's
 interests, communication preferences, sensory preferences, and preferred
 activity length. Generic suggestions may not account for those preferences,
 and caregivers need to review ideas before trying them.
 
-## 4. Proposed Solution
+## Proposed Solution
 
 The app provides a simple Streamlit dashboard to select preferences, request
 three activity ideas from OpenAI, and give one of four feedback choices about
@@ -28,7 +28,7 @@ use AI.
 Recommendations are suggestions only. A parent or caregiver must review
 activities and supervise throughout.
 
-## 5. Target Users
+## Target Users
 
 - Parents and caregivers exploring learning and play ideas.
 - Students and reviewers evaluating an AI-assisted software prototype.
@@ -38,7 +38,7 @@ Use fictional information in demonstrations and tests. The preferences form
 can also be filled in by a user; do not enter a child's name or other
 identifying information.
 
-## 6. Key Features
+## Key Features
 
 1. **Parent Dashboard** — a central page for preferences, recommendations,
    feedback, and the learning area.
@@ -64,7 +64,7 @@ identifying information.
    field/activity details in the app's developer/server logs without logging
    the full AI response or child preferences.
 
-## 7. Technology Stack
+## Technology Stack
 
 - Python
 - Streamlit
@@ -75,7 +75,7 @@ identifying information.
 
 GitHub Copilot is a development tool; it is not called by the running app.
 
-## 8. Application Architecture
+## Application Architecture
 
 ```text
 Parent or caregiver
@@ -100,7 +100,7 @@ Streamlit app (app.py)
 The app does not use a database or authentication. Preference, game, feedback,
 and generated-activity state is kept in the current Streamlit session.
 
-## 9. How AI Is Used
+## How AI Is Used
 
 When recommendations are requested, the service sends the validated preference
 choices to OpenAI and asks for three structured activity recommendations.
@@ -116,7 +116,7 @@ some risks; they do not prove that a suggestion is safe or appropriate.
 The animal-matching game uses fixed local data and deterministic game logic.
 It does not call OpenAI.
 
-## 10. Installation Requirements
+## Installation Requirements
 
 - Windows with PowerShell (the commands below use PowerShell syntax).
 - Python 3.10 or newer.
@@ -128,7 +128,7 @@ It does not call OpenAI.
 The dashboard and local game can be explored without an API key, but
 recommendation generation requires one.
 
-## 11. Setup Instructions
+## Setup Instructions
 
 Open PowerShell and change to the project folder. Replace the example path
 with the location where you saved this project:
@@ -150,7 +150,7 @@ If PowerShell prevents virtual-environment activation, follow your
 organization's approved PowerShell execution-policy guidance. Do not change
 security settings just to run this project without understanding the impact.
 
-## 12. Running the Application
+## Running the Application
 
 Set the API key in the current PowerShell session. Replace the placeholder
 locally; never paste a real key into source code, this README, or a commit:
@@ -175,7 +175,7 @@ The API key is read from the environment variable and is not stored in the
 project files. The `.gitignore` excludes local environment files and
 credential files; still check carefully before sharing or committing files.
 
-## 13. Example User Workflow
+## Example User Workflow
 
 1. Open the Parent Dashboard.
 2. Select preferences and choose at least one interest, then select **Save
@@ -191,7 +191,7 @@ credential files; still check carefully before sharing or committing files.
 7. In the Children's Learning Area, optionally start the Animal Matching
    Game. It can be exited at any time.
 
-## 14. Testing and Evaluation
+## Testing and Evaluation
 
 Run the automated test suite from the project folder:
 
@@ -205,7 +205,7 @@ result covers the implemented software checks, not clinical safety or
 therapeutic effectiveness. The latest run also showed a deprecation warning
 from an installed test-plugin dependency.
 
-## 15. Safety and Privacy
+## Safety and Privacy
 
 ### Parent review and supervision
 
@@ -246,7 +246,7 @@ the recommendations remain blocked. Diagnostic logs contain short reason
 codes and limited field/activity metadata; they are not a substitute for
 reviewing the recommendation.
 
-## 16. Known Limitations
+## Known Limitations
 
 - AI-generated recommendations can vary. A safe suggestion may be rejected
   intermittently because the local text checks do not understand language
@@ -263,7 +263,7 @@ reviewing the recommendation.
 - The game uses a fixed set of animal rounds rather than personalized or
   AI-generated content.
 
-## 17. Future Enhancements
+## Future Enhancements
 
 These are ideas only; they are not implemented features:
 
@@ -274,7 +274,7 @@ These are ideas only; they are not implemented features:
 - Expand the activity and game content after further usability and safety
   review.
 
-## 18. Springboard Concepts Demonstrated
+## Springboard Concepts Demonstrated
 
 - Integrating an external AI API into a Python application.
 - Prompt design for personalization and output constraints.
